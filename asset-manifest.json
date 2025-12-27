@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.995af890.css",
+    "main.js": "/static/js/main.b76ad9f7.js",
+    "static/js/453.aea940fa.chunk.js": "/static/js/453.aea940fa.chunk.js",
+    "static/media/dajkisa.png": "/static/media/dajkisa.0ea0f976567f8ecea0b5.png",
+    "index.html": "/index.html",
+    "main.995af890.css.map": "/static/css/main.995af890.css.map",
+    "main.b76ad9f7.js.map": "/static/js/main.b76ad9f7.js.map",
+    "453.aea940fa.chunk.js.map": "/static/js/453.aea940fa.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.995af890.css",
+    "static/js/main.b76ad9f7.js"
+  ]
+}

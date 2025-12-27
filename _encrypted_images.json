@@ -1,0 +1,34 @@
+{
+  "files": [
+    {
+      "original": "/favicon.ico",
+      "encrypted": "/favicon.ico.enc",
+      "mime": "image/x-icon"
+    },
+    {
+      "original": "/images/miguelos.png",
+      "encrypted": "/images/miguelos.png.enc",
+      "mime": "image/png"
+    },
+    {
+      "original": "/images/xyqkz.png",
+      "encrypted": "/images/xyqkz.png.enc",
+      "mime": "image/png"
+    },
+    {
+      "original": "/logo192.png",
+      "encrypted": "/logo192.png.enc",
+      "mime": "image/png"
+    },
+    {
+      "original": "/logo512.png",
+      "encrypted": "/logo512.png.enc",
+      "mime": "image/png"
+    },
+    {
+      "original": "/static/media/dajkisa.0ea0f976567f8ecea0b5.png",
+      "encrypted": "/static/media/dajkisa.0ea0f976567f8ecea0b5.png.enc",
+      "mime": "image/png"
+    }
+  ]
+}
